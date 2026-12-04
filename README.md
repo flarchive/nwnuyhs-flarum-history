@@ -2,13 +2,13 @@
 
 > **Read-only archive of released versions of nwnuyhs/flarum-history.** Not for installation: use [Packagist](https://packagist.org/packages/nwnuyhs/flarum-history) or the [upstream repository](https://github.com/nwnuyhs/flarum-history).
 
-**0** versions archived · Latest: [`v1.0.0`](https://github.com/flarchive/nwnuyhs-flarum-history/tree/archive/v1.0.0) · License: `MIT` · Flarum: `^2.0`
+**1** versions archived · Latest: [`v1.0.0`](https://github.com/flarchive/nwnuyhs-flarum-history/tree/archive/v1.0.0) · License: `MIT` · Flarum: `^2.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `v1.0.0` | 2026-12-04 | `^2.0` | [Browse](https://github.com/flarchive/nwnuyhs-flarum-history/tree/archive/v1.0.0) |
 
 Catalog entry: [packages/nwnuyhs-flarum-history.json](https://github.com/flarchive/archive-index/blob/main/packages/nwnuyhs-flarum-history.json)
 
